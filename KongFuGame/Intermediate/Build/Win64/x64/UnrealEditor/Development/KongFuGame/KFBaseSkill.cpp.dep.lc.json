@@ -1,0 +1,25 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\uework\\kongfugame\\kongfugame\\source\\kongfugame\\private\\kfbaseskill.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\uework\\kongfugame\\kongfugame\\intermediate\\build\\win64\\x64\\kongfugameeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\uework\\kongfugame\\kongfugame\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\kongfugame\\definitions.kongfugame.h",
+            "d:\\uework\\kongfugame\\kongfugame\\source\\kongfugame\\public\\kfbaseskill.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\uobject\\noexporttypes.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\uobject\\propertyaccessutil.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\serialization\\testundeclaredscriptstructobjectreferences.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\core\\public\\math\\unitconversion.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\core\\public\\math\\unitconversion.inl",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\core\\public\\internationalization\\polyglottextdata.h",
+            "d:\\uework\\kongfugame\\kongfugame\\source\\kongfugame\\public\\kfbasebody.h",
+            "d:\\visualstudio\\vc\\tools\\msvc\\14.38.33130\\include\\map",
+            "d:\\visualstudio\\vc\\tools\\msvc\\14.38.33130\\include\\xtree",
+            "d:\\uework\\kongfugame\\kongfugame\\intermediate\\build\\win64\\unrealeditor\\inc\\kongfugame\\uht\\kfbasebody.generated.h",
+            "d:\\uework\\kongfugame\\kongfugame\\intermediate\\build\\win64\\unrealeditor\\inc\\kongfugame\\uht\\kfbaseskill.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

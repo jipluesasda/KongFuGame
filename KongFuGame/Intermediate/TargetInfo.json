@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "KongFuGame",
+			"Path": "..\\Source\\KongFuGame.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "KongFuGameEditor",
+			"Path": "..\\Source\\KongFuGameEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

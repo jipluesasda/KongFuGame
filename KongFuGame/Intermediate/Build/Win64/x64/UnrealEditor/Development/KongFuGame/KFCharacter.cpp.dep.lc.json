@@ -1,0 +1,36 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\uework\\kongfugame\\kongfugame\\source\\kongfugame\\private\\kfcharacter.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\uework\\kongfugame\\kongfugame\\intermediate\\build\\win64\\x64\\kongfugameeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\uework\\kongfugame\\kongfugame\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\kongfugame\\definitions.kongfugame.h",
+            "d:\\uework\\kongfugame\\kongfugame\\source\\kongfugame\\public\\kfcharacter.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\net\\core\\public\\net\\core\\nettoken\\nettokenexportcontext.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\experimental\\iris\\core\\public\\iris\\serialization\\irisobjectreferencepackagemap.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\iriscore\\uht\\irisobjectreferencepackagemap.generated.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\charactermovementreplication.generated.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\rootmotionsource.generated.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\character.generated.h",
+            "d:\\uework\\kongfugame\\kongfugame\\source\\kongfugame\\public\\kfbaseskill.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\uobject\\noexporttypes.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\uobject\\propertyaccessutil.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\coreuobject\\public\\serialization\\testundeclaredscriptstructobjectreferences.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\core\\public\\math\\unitconversion.h",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\core\\public\\math\\unitconversion.inl",
+            "d:\\ue\\ueengine\\ue_5.5\\engine\\source\\runtime\\core\\public\\internationalization\\polyglottextdata.h",
+            "d:\\uework\\kongfugame\\kongfugame\\source\\kongfugame\\public\\kfbasebody.h",
+            "d:\\visualstudio\\vc\\tools\\msvc\\14.38.33130\\include\\map",
+            "d:\\visualstudio\\vc\\tools\\msvc\\14.38.33130\\include\\xtree",
+            "d:\\uework\\kongfugame\\kongfugame\\intermediate\\build\\win64\\unrealeditor\\inc\\kongfugame\\uht\\kfbasebody.generated.h",
+            "d:\\uework\\kongfugame\\kongfugame\\intermediate\\build\\win64\\unrealeditor\\inc\\kongfugame\\uht\\kfbaseskill.generated.h",
+            "d:\\uework\\kongfugame\\kongfugame\\intermediate\\build\\win64\\unrealeditor\\inc\\kongfugame\\uht\\kfcharacter.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
